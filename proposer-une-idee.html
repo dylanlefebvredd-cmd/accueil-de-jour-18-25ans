@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Proposer une idée - Accueil de Jour 18-25ans</title>
+
+  <meta name="description" content="Proposez une idée, une activité ou une initiative pour le futur Accueil de Jour 18-25ans à Condrieu.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f2e8;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      text-align: center;
+      background: #245c43;
+      color: white;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin: 0;
+    }
+
+    header p {
+      color: #f5dfaa;
+      margin-top: 12px;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 15px;
+    }
+
+    section {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    }
+
+    h2 {
+      color: #245c43;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-top: 18px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      margin-top: 8px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      font-family: Arial, sans-serif;
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    button {
+      background: #245c43;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 25px;
+      width: 100%;
+    }
+
+    button:hover {
+      background: #17452f;
+    }
+
+    .info {
+      background: #e8f1e8;
+      border-left: 5px solid #245c43;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .retour {
+      display: inline-block;
+      background: #245c43;
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #245c43;
+      color: white;
+    }
+
+    footer a {
+      color: #f5dfaa;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 25px;
+      }
+
+      main {
+        padding: 10px;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Proposer une idée</h1>
+  <p>Accueil de Jour 18-25ans · Condrieu et ses alentours</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>Vos idées comptent</h2>
+
+    <p>
+      Le futur Accueil de Jour 18-25ans souhaite construire un lieu
+      à l'écoute des besoins, des envies et des propositions de chacun.
+    </p>
+
+    <p>
+      Vous êtes jeune, habitant, bénévole, professionnel, association
+      ou partenaire potentiel ? Vous pouvez proposer une activité,
+      un atelier, une initiative ou une idée pour faire évoluer le projet.
+    </p>
+
+    <div class="info">
+      <strong>
+        Toutes les propositions sont les bienvenues.
+        Chaque idée peut contribuer à construire un lieu
+        accueillant, solidaire et humain.
+      </strong>
+    </div>
+  </section>
+
+  <section>
+    <h2>Formulaire de proposition</h2>
+
+    <!-- REMPLACER EMAIL_A_REMPLACER PAR TON ADRESSE -->
+
+    <form action="https://formsubmit.co/EMAIL_A_REMPLACER"
+          method="POST">
+
+      <input type="hidden" name="_subject"
+             value="Nouvelle idée - Accueil de Jour 18-25ans">
+
+      <input type="hidden" name="_template"
+             value="table">
+
+      <input type="hidden" name="_captcha"
+             value="true">
+
+      <label for="nom">Nom ou prénom (facultatif)</label>
+      <input type="text" id="nom" name="Nom"
+             placeholder="Votre nom ou prénom">
+
+      <label for="profil">Vous êtes :</label>
+
+      <select id="profil" name="Profil" required>
+        <option value="">Choisissez votre profil</option>
+        <option>Jeune de 18 à 25 ans</option>
+        <option>Habitant</option>
+        <option>Bénévole</option>
+        <option>Association</option>
+        <option>Professionnel</option>
+        <option>Entreprise</option>
+        <option>Autre</option>
+      </select>
+
+      <label for="titre">Titre de votre idée</label>
+
+      <input type="text" id="titre" name="Titre de l'idée"
+             placeholder="Exemple : Atelier cuisine"
+             required>
+
+      <label for="categorie">Catégorie de proposition</label>
+
+      <select id="categorie" name="Catégorie">
+        <option value="">Choisissez une catégorie</option>
+        <option>Activité</option>
+        <option>Atelier</option>
+        <option>Sortie</option>
+        <option>Aménagement du lieu</option>
+        <option>Solidarité</option>
+        <option>Partenariat</option>
+        <option>Autre idée</option>
+      </select>
+
+      <label for="idee">Décrivez votre idée</label>
+
+      <textarea id="idee" name="Description"
+                placeholder="Expliquez votre proposition, vos besoins ou votre idée..."
+                required></textarea>
+
+      <label for="email">Adresse e-mail (facultatif)</label>
+
+      <input type="email" id="email" name="E-mail"
+             placeholder="Pour être recontacté si vous le souhaitez">
+
+      <label>
+        <input type="checkbox" name="Consentement"
+               value="J'accepte que les informations soient utilisées pour traiter ma proposition."
+               required
+               style="width:auto;">
+        J'accepte que les informations transmises soient utilisées
+        uniquement pour traiter ma proposition.
+      </label>
+
+      <button type="submit">
+        Envoyer ma proposition
+      </button>
+
+    </form>
+  </section>
+
+  <section>
+    <h2>Merci pour votre participation</h2>
+
+    <p>
+      Votre contribution permet de faire vivre les idées,
+      de favoriser l'entraide et de participer à la construction
+      d'un lieu ouvert, humain et solidaire.
+    </p>
+
+    <a class="retour" href="index.html">
+      Retour à l'accueil
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <p>Accueil de Jour 18-25ans</p>
+  <p>Condrieu et ses alentours</p>
+  <p>Un endroit pour souffler. Une présence pour avancer.</p>
+  <a href="index.html">Retour au site</a>
+</footer>
+
+</body>
+</html>
