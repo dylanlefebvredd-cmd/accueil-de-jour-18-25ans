@@ -488,10 +488,21 @@
           <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Condrieu+69420+France" target="_blank" rel="noopener">Voir Condrieu sur la carte</a>
         </div>
 
-        <iframe class="map"
-                title="Carte de Condrieu"
-                loading="lazy"
-                src="https://www.google.com/maps?q=Condrieu%2069420%20France&output=embed"></iframe>
+        <div id="mapPlaceholder" class="map-placeholder">
+  <p>La carte de Condrieu sera affichée après votre accord.</p>
+  <button type="button" onclick="acceptMapCookies()">
+    Afficher la carte
+  </button>
+</div>
+
+<iframe
+  id="googleMap"
+  class="map"
+  title="Carte de Condrieu"
+  loading="lazy"
+  data-src="https://www.google.com/maps?q=Condrieu%2069420%20France&output=embed"
+  style="display:none;">
+</iframe>
       </div>
     </div>
   </section>
