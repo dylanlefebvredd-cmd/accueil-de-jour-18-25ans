@@ -551,5 +551,54 @@
   document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 
+<div id="cookieBanner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#183b35;color:white;padding:22px;z-index:9999;text-align:center;">
+  <p>Nous utilisons Google Maps pour afficher la carte de Condrieu. Cette carte peut déposer des cookies ou utiliser des traceurs. Vous pouvez accepter ou refuser son affichage.</p>
+  <button onclick="acceptMapCookies()" style="padding:12px 20px;margin:5px;background:#d7a85c;border:0;border-radius:6px;cursor:pointer;">
+    Tout accepter
+  </button>
+  <button onclick="refuseMapCookies()" style="padding:12px 20px;margin:5px;background:white;color:#183b35;border:0;border-radius:6px;cursor:pointer;">
+    Tout refuser
+  </button>
+</div>
+
+<script>
+function acceptMapCookies() {
+  localStorage.setItem("mapConsent", "accepted");
+  showGoogleMap();
+  document.getElementById("cookieBanner").style.display = "none";
+}
+
+function refuseMapCookies() {
+  localStorage.setItem("mapConsent", "refused");
+  document.getElementById("cookieBanner").style.display = "none";
+}
+
+function showGoogleMap() {
+  const map = document.getElementById("googleMap");
+  const placeholder = document.getElementById("mapPlaceholder");
+
+  if (map) {
+    map.src = map.dataset.src;
+    map.style.display = "block";
+  }
+
+  if (placeholder) {
+    placeholder.style.display = "none";
+  }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  const consent = localStorage.getItem("mapConsent");
+
+  if (consent === "accepted") {
+    showGoogleMap();
+  } else if (consent === "refused") {
+    document.getElementById("cookieBanner").style.display = "none";
+  } else {
+    document.getElementById("cookieBanner").style.display = "block";
+  }
+});
+</script>
+
 </body>
 </html>
